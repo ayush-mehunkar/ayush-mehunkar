@@ -37,7 +37,7 @@ I'm a DevOps and Cloud learner building hands-on skills with Linux, Bash scripti
 | # | Project | Description | Repository |
 |---|---|---|---|
 | 01 | Foundation: Top 20 Linux Commands | Essential Linux commands for DevOps beginners. | [View →](https://github.com/ayush-mehunkar/Linux-top20-commands) |
-| 02 | Terraform: Create S3 Bucket | Provision an AWS S3 bucket using Terraform. | [View →](https://github.com/YOUR_USERNAME/terraform-s3-bucket) |
+| 02 | Terraform: Create S3 Bucket | Provision an AWS S3 bucket using Terraform. | [View →](https://github.com/ayush-mehunkar/Terraform-S3-Bucket) |
 | 03 | Terraform: S3 Website Hosting | Host a static website on Amazon S3 using Terraform. | [View →](https://github.com/ayush-mehunkar/S3-Portfolio-Terraform) |
 | 04 | AWS: Static Website on S3 | Host a static website using Amazon S3. | [View →](https://github.com/YOUR_USERNAME/aws-s3-static-hosting) |
 | 05 | Shell Scripting: Automate Apache Deployment | Automate Apache2 installation and startup on Ubuntu Linux using a Bash script. | [View →](https://bitbucket.org/ayush-mehunkar/shell-scripting-automating-apache-deployment) |
