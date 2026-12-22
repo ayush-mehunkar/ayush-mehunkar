@@ -56,7 +56,7 @@ I'm a DevOps and Cloud learner building hands-on skills with Linux, Bash scripti
 
 ## 📬 Connect With Me
 
-- 💼 LinkedIn: [Ayush Mehunkar](https://linkedin.com/in/ayush-mehunkar-68999725)
+- 💼 LinkedIn: [Ayush Mehunkar](https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BRy9CoxaARby8odnevdKAUA%3D%3D)
 - 📧 Email: [ayushmehunkar767@gmail.com](mailto:ayushmehunkar767@gmail.com)
 - 💻 GitHub: [ayush-mehunkar](https://github.com/ayush-mehunkar)
 
