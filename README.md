@@ -37,7 +37,7 @@ I'm a DevOps and Cloud learner building hands-on skills with Linux, Bash scripti
 | # | Project | Description | Repository |
 |---|---|---|---|
 | 01 | Foundation: Top 20 Linux Commands | Essential Linux commands for DevOps beginners. | [View →](https://github.com/ayush-mehunkar/Linux-top20-commands) |
-| 02 | Linux Foundation: Linux Command Practice | Execute and document essential Linux commands. | [View →](https://github.com/ayush-mehunkar/Linux-foundation/tree/main)
+| 02 | Linux Foundation: Linux Command Practice | Execute and document essential Linux commands. | [View →](https://github.com/ayush-mehunkar/Linux-foundation/tree/main) |
 | 03 | Terraform: Create S3 Bucket | Provision an AWS S3 bucket using Terraform. | [View →](https://github.com/ayush-mehunkar/Terraform-S3-Bucket) |
 | 04 | Terraform: S3 Website Hosting | Host a static website on Amazon S3 using Terraform. | [View →](https://github.com/ayush-mehunkar/S3-Portfolio-Terraform) |
 | 05 | AWS: Static Website on S3 | Host a static website using Amazon S3. | [View →](https://github.com/ayush-mehunkar/AWS-Static-Website-S3) |
@@ -52,13 +52,13 @@ I'm a DevOps and Cloud learner building hands-on skills with Linux, Bash scripti
 
 ## 📜 Certifications
 
-- Add completed certifications here.
+- [Tools of the Trade: Linux and SQL – Coursera](https://coursera.org/share/abf0849e0435ff5216719317d7c52f5d)
 
 ---
 
 ## 📬 Connect With Me
 
-- 💼 LinkedIn: [Ayush Mehunkar](https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BRy9CoxaARby8odnevdKAUA%3D%3D)
+- 💼 LinkedIn: [Ayush Mehunkar](https://www.linkedin.com/in/ayush-mehunkar-68999725b/)
 - 📧 Email: [ayushmehunkar767@gmail.com](mailto:ayushmehunkar767@gmail.com)
 - 💻 GitHub: [ayush-mehunkar](https://github.com/ayush-mehunkar)
 
