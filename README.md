@@ -45,6 +45,7 @@ I'm a DevOps and Cloud learner building hands-on skills with Linux, Bash scripti
 | 07 | Kubernetes: Kubernetes Nginx Deployment     | Deployed an Nginx web server using Kubernetes, Docker, and Minikube with 3 Pods and a NodePort Service. |   [View →](https://github.com/ayush-mehunkar/Kubernetes-Nginx-Deployment) |
 | 08 | CI/CD: Automated Pipeline with Bitbucket | Built a CI/CD pipeline using Bitbucket Pipelines and Node.js 22, with automated build and testing, staging deployment, and manual production deployment. |  [View →](https://github.com/ayush-mehunkar/CICD---Pipeline)  |
 | 09 | AWS IAM: Identity and Access Management | Configured IAM users, groups, roles, S3 read-only permissions, and root account MFA. | [View →](https://github.com/ayush-mehunkar/AWS-IAM-Identity-and-Access-Management) |
+| 10 | AWS: EC2 with SSM Session Manager | Launched an EC2 instance and established secure access using AWS Systems Manager Session Manager. | [View →](https://github.com/ayush-mehunkar/AWS-EC2-SSM-Connection)
  
 
 > More projects will be added as I complete new learning modules.
